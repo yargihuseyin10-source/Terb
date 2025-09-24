@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tamir & Alım Satım</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Tamir & Alım Satım</h1>
+    <p id="tagline">Profesyonel servis — garantiyle</p>
+    <button id="themeBtn">Tema</button>
+    <button id="langBtn">Dil</button>
+  </header>
+
+  <main>
+    <section id="products">
+      <h2>Ürünler</h2>
+      <input id="filterSearch" placeholder="Ürün ara...">
+      <select id="filterBrand">
+        <option value="">Marka seç</option>
+        <option value="iPhone">iPhone</option>
+        <option value="Samsung">Samsung</option>
+        <option value="Xiaomi">Xiaomi</option>
+      </select>
+      <select id="sortBy">
+        <option value="">Sırala</option>
+        <option value="price-asc">Fiyat Artan</option>
+        <option value="price-desc">Fiyat Azalan</option>
+        <option value="new">Yeni</option>
+      </select>
+      <div id="productsGrid" class="grid"></div>
+      <button id="loadMoreBtn" onclick="loadMore()">Daha Fazla</button>
+    </section>
+
+    <section id="gallery">
+      <h2>Galeri (Öncesi / Sonrası)</h2>
+      <div id="galleryGrid" class="grid"></div>
+    </section>
+
+    <section id="reviews">
+      <h2>Müşteri Yorumları (<span id="reviewCount"></span>)</h2>
+      <div id="testiWrap"></div>
+    </section>
+
+    <section id="blog">
+      <h2>Blog</h2>
+      <div id="blogGrid" class="grid"></div>
+    </section>
+
+    <section id="faq">
+      <h2>Sık Sorulan Sorular</h2>
+      <div>
+        <div onclick="toggleFaq(this)">Garanti var mı?</div>
+        <div style="display:none">Evet, tüm cihazlarımız garanti kapsamındadır.</div>
+      </div>
+      <div>
+        <div onclick="toggleFaq(this)">Kargo süresi?</div>
+        <div style="display:none">1-3 iş günü içinde teslim edilir.</div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>İletişim</h2>
+      <form id="contactForm">
+        <input placeholder="Adınız" required>
+        <input type="email" placeholder="E-posta" required>
+        <textarea placeholder="Mesajınız"></textarea>
+        <button type="submit">Gönder</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Tamir & Alım Satım</p>
+    <nav class="socials">
+      <a href="https://facebook.com/huseyin.yargi" target="_blank">Facebook</a>
+      <a href="https://instagram.com/hsyn_yarg42" target="_blank">Instagram</a>
+      <a href="https://www.linkedin.com/in/huseyin-yargi" target="_blank">LinkedIn</a>
+      <a href="https://www.youtube.com/" target="_blank">YouTube</a>
+      <a href="https://www.tiktok.com/" target="_blank">TikTok</a>
+      <a href="https://wa.me/905344883746" target="_blank">WhatsApp</a>
+    </nav>
+  </footer>
+
+  <!-- Chatbot -->
+  <div id="chatbot">
+    <div id="chatHeader">💬 Hüso Bot</div>
+    <div id="chatBody"></div>
+    <input id="chatInput" placeholder="Mesaj yaz...">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
